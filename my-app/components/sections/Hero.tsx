@@ -4,6 +4,11 @@
 import dynamic from "next/dynamic";
 import RotatingText from "@/components/ui/RotatingText";
 import StarBorder from "@/components/ui/StarBorder";
+import { FaReact,FaNodeJs } from "react-icons/fa";
+import { RiNextjsFill } from "react-icons/ri";
+import { SiMongodb,SiExpress  } from "react-icons/si";
+
+
 
 const Lanyard = dynamic(
     () => import("@/components/ui/Lanyard"),
@@ -70,7 +75,8 @@ export default function Hero() {
 
                         <StarBorder
                             as="a"
-                            href="/public/resume.pdf"
+                            href="/Ashik_Ahamed_FS_Resume.pdf"
+                            download="Ashik_Ahamed_FS_Resume.pdf"
                             target="_blank"
                             color="#111111"
 
@@ -100,14 +106,18 @@ export default function Hero() {
                     </div>
 
                     {/* TECHNOLOGIES */}
-                    <div className="mt-16 flex flex-wrap items-center gap-x-7 gap-y-4 text-sm font-medium text-gray-600">
-                        <span>React</span>
+                    <div className="mt-16 flex flex-wrap items-center gap-x-3 gap-y-4 text-sm font-medium text-gray-600">
+                        <FaReact /><span>React</span>
+                        
                         <span className="h-6 w-px bg-gray-300" />
-                        <span>Next.js</span>
+                        <RiNextjsFill /><span>Next.js</span>
                         <span className="h-6 w-px bg-gray-300" />
-                        <span>TypeScript</span>
+                        <SiMongodb /><span>MongoDB</span>
                         <span className="h-6 w-px bg-gray-300" />
-                        <span>Node.js</span>
+                        <FaNodeJs /><span>Node.js</span>
+                        <span className="h-6 w-px bg-gray-300" />
+                        <SiExpress /><span>Express.js</span>
+                        
                     </div>
 
                 </div>

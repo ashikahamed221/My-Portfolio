@@ -8,14 +8,14 @@ export default function Home() {
       <Navbar  />
       <Hero />
 
-      <section
+      {/* <section
         id="home"
         className="flex min-h-screen items-center justify-center"
       >
         <h1 className="text-5xl font-bold">
           ASHIK AHAMED
         </h1>
-      </section>
+      </section> */}
     </main>
   );
 }

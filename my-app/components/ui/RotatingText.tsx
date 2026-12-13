@@ -217,8 +217,17 @@ const RotatingText = forwardRef<RotatingTextRef, RotatingTextProps>((props, ref)
   }, [texts, activeIndex, splitBy]);
 
   const order = useMemo(() => {
-    const total = elements.reduce((sum, word) => sum + word.characters.length, 0);
-    const shuffled = Array.from({ length: total }, (_, i) => i).sort(() => Math.random() - 0.5);
+    const total = elements.reduce(
+      (sum, word) => sum + word.characters.length,
+      0
+    );
+
+    // Keep the order deterministic during server and client rendering.
+    const shuffled = Array.from(
+      { length: total },
+      (_, index) => index
+    );
+
     return { total, shuffled };
   }, [elements]);
 
