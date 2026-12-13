@@ -67,15 +67,15 @@ export default function BubbleMenu({ logo, items }: BubbleMenuProps) {
           onClick={() => setOpen((v) => !v)}
           aria-label="Toggle menu"
           aria-expanded={open}
-          className="pointer-events-auto relative h-12 w-12 cursor-pointer rounded-full bg-white shadow-lg"
+          className="pointer-events-auto relative h-12 w-12 cursor-pointer rounded-full bg-black shadow-lg"
         >
           <span
-            className={`absolute left-3 top-[19px] h-0.5 w-6 rounded bg-black transition-transform ${
+            className={`absolute left-3 top-[19px] h-0.5 w-6 rounded bg-white transition-transform ${
               open ? 'translate-y-1 rotate-45' : ''
             }`}
           />
           <span
-            className={`absolute left-3 top-[27px] h-0.5 w-6 rounded bg-black transition-transform ${
+            className={`absolute left-3 top-[27px] h-0.5 w-6 rounded bg-white transition-transform ${
               open ? '-translate-y-1 -rotate-45' : ''
             }`}
           />
