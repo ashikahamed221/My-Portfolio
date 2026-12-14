@@ -52,7 +52,7 @@ export default function BubbleMenu({ logo, items }: BubbleMenuProps) {
       {/* Top bar: logo and toggle only */}
       <nav
         aria-label="Main navigation"
-        className="pointer-events-none fixed inset-x-0 top-4 z-[1001] flex items-center justify-between px-4 md:px-8"
+        className="pointer-events-none fixed left-4 right-4 top-4 z-[1001] flex items-center justify-between md:left-8 md:right-8"
       >
         <a
           href="#home"

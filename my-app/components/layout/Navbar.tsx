@@ -7,9 +7,13 @@ const items: MenuItem[] = [
   { label: 'My Skills', href: '#skills', rotation: -6, color: '#f59e0b' },
   { label: 'Projects', href: '#projects', rotation: 6, color: '#ef4444' },
   { label: 'Certifications', href: '#achievements', rotation: -6, color: '#8b5cf6' },
-  { label: 'Say Hii', href: '#contact', rotation: 6, color: '#ec4899' },
+  { label: 'Say Hi', href: '#contact', rotation: 6, color: '#ec4899' },
 ];
 
 export default function Navbar() {
-  return <BubbleMenu logo={<span className="text-4xl font-thin">AA</span>} items={items} />;
+  return (
+     <div>
+       <BubbleMenu logo={<span className="text-4xl font-thin">AA</span>} items={items} />
+     </div>
+  );
 }

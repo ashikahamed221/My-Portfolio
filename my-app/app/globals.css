@@ -41,10 +41,10 @@
 }
 
 
-
 html {
   scroll-behavior: smooth;
 }
+
 
 ::selection {
   background: #111111;
