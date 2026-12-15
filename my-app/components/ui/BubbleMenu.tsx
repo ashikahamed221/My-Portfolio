@@ -52,12 +52,12 @@ export default function BubbleMenu({ logo, items }: BubbleMenuProps) {
       {/* Top bar: logo and toggle only */}
       <nav
         aria-label="Main navigation"
-        className="pointer-events-none fixed left-4 right-4 top-4 z-[1001] flex items-center justify-between md:left-8 md:right-8"
+        className="pointer-events-none fixed inset-x-0 top-4 z-[1001] flex items-center justify-between gap-2 px-3 sm:px-4 md:px-8"
       >
         <a
           href="#home"
           onClick={() => setOpen(false)}
-          className="pointer-events-auto flex h-12 items-center rounded-full bg-white px-5 text-black shadow-lg"
+          className="pointer-events-auto flex h-11 shrink-0 items-center rounded-full bg-white px-3 text-black shadow-lg sm:h-12 sm:px-5"
         >
           {logo}
         </a>
@@ -67,7 +67,7 @@ export default function BubbleMenu({ logo, items }: BubbleMenuProps) {
           onClick={() => setOpen((v) => !v)}
           aria-label="Toggle menu"
           aria-expanded={open}
-          className="pointer-events-auto relative h-12 w-12 cursor-pointer rounded-full bg-black shadow-lg"
+          className="pointer-events-auto relative h-11 w-11 shrink-0 cursor-pointer rounded-full bg-black shadow-lg sm:h-12 sm:w-12"
         >
           <span
             className={`absolute left-3 top-[19px] h-0.5 w-6 rounded bg-white transition-transform ${

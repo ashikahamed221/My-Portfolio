@@ -12,8 +12,9 @@ const items: MenuItem[] = [
 
 export default function Navbar() {
   return (
-     <div>
-       <BubbleMenu logo={<span className="text-4xl font-thin">AA</span>} items={items} />
-     </div>
+    //  <div className="flex flex-col items-center max-w-7xl mx-auto z-50">
+      
+    //  </div>
+      <BubbleMenu logo={<span className="text-4xl font-thin">AA</span>} items={items} />
   );
 }
